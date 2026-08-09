@@ -1,0 +1,54 @@
+{
+  "best_k": 4,
+  "kmeans_silhouette": 0.13405889235955584,
+  "hierarchical_silhouette": 0.13689728975459198,
+  "adjusted_rand_index": 0.31360981006755606,
+  "feature_cols": [
+    "age",
+    "satisfaction_score",
+    "num_properties",
+    "total_spend",
+    "avg_price",
+    "max_price",
+    "avg_floor_area",
+    "total_floor_area",
+    "num_towers",
+    "pct_apartment",
+    "is_repeat_buyer",
+    "purchase_span_days",
+    "client_type_enc",
+    "gender_enc",
+    "acquisition_purpose_enc",
+    "loan_applied_enc"
+  ],
+  "silhouette_by_k": {
+    "2": 0.15565414095909882,
+    "3": 0.16033514387170267,
+    "4": 0.13405889235955584,
+    "5": 0.11345226714846865,
+    "6": 0.12350275635740252,
+    "7": 0.112343268367295,
+    "8": 0.11143901444973223
+  },
+  "inertia_by_k": {
+    "2": 24824.334419052786,
+    "3": 22424.587539172942,
+    "4": 20744.402011764134,
+    "5": 19620.707757933636,
+    "6": 18008.856507031334,
+    "7": 17334.694044961107,
+    "8": 16762.388505874762
+  },
+  "cluster_names": {
+    "0": "Premium Unit Buyers",
+    "1": "Growth Investors",
+    "2": "Value-Conscious Buyers",
+    "3": "Elite Portfolio Investors"
+  },
+  "cluster_sizes": {
+    "2": 782,
+    "1": 697,
+    "0": 482,
+    "3": 39
+  }
+}
